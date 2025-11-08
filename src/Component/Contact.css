@@ -1,0 +1,81 @@
+
+.formc{
+    padding: 10px;
+    font-family: "Work Sans", sans-serif;
+    font-size: 18px;
+    
+
+
+}
+.formc label{
+    width: 100%;
+    padding-bottom: 7px;
+}
+.formc input{
+    width: 100%;
+    padding: 10px;
+    font-family: "Work Sans", sans-serif;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #c0c0c0;
+}
+.formc textarea{
+    width: 100%;
+    padding: 10px;
+    height: 80px;
+    font-family: "Work Sans", sans-serif;
+    font-size: 18px;
+}
+.formc button{
+    padding: 15px 50px;
+    background-color: #2962ff;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    &:hover{
+        background-color: #5e88fa;
+        cursor: pointer;
+    }
+}
+.formc button:focus{
+    border: none;
+}
+
+/* Responsive Styles for Contact Form */
+@media (max-width: 768px) {
+    .formc {
+        padding: 15px;
+        font-size: 16px;
+    }
+    
+    .formc input,
+    .formc textarea {
+        font-size: 16px;
+        padding: 12px;
+    }
+    
+    .formc button {
+        padding: 12px 30px;
+        font-size: 16px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .formc {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .formc input,
+    .formc textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+    
+    .formc button {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+}
+

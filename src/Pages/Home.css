@@ -1,0 +1,592 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.Hero {
+    width: 100%;
+    background-color: #2962ff10;
+
+}
+
+.mycontainer {
+    width: 80%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 50% auto;
+    height: 80vh;
+    padding: 0;
+    flex-direction: row;
+    align-items: center;
+    gap: 7%;
+}
+
+
+.heroimg img {
+    width: 70%;
+    border: 20px solid;
+    border-radius: 50%;
+}
+
+.herotxt h1 {
+    font-size: 4em;
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+.highlight {
+    color: #2962ff;
+
+}
+
+.herotxt h3 {
+    font-size: 2em;
+    margin-top: -10px;
+    font-weight: 500;
+    font-family: "Work Sans", sans-serif;
+}
+
+.herotxt p {
+    font-size: 1.2em;
+    font-weight: 300;
+    font-family: "Work Sans", sans-serif;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.btn1 {
+    background-color: #2962ff;
+    border-radius: 7px;
+    padding: 17px 30px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 1em;
+    border: 0;
+    border-bottom: 4px solid #0b1c49;
+    transition: .3s ease-in-out;
+    color: white;
+
+}
+
+.btn1:hover {
+    transform: translateY(-3px);
+    background-color: #1a40a7;
+    border-bottom: 4px solid #0b1c49;
+
+}
+
+.herobtn {
+    display: flex;
+    gap: 2%;
+}
+
+.btn2 {
+    background-color: transparent;
+    border-radius: 7px;
+    padding: 17px 30px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-size: 1em;
+    border: 0;
+    border: 2px solid #2962ff;
+    transition: .5s ease-in-out;
+    color: #2962ff;
+
+}
+
+.btn2:hover {
+    transform: translateY(-3px);
+    background-color: #2962ff;
+    color: aliceblue;
+
+}
+
+.ScrollMar {
+    background-color: #2962ff;
+    padding: 20px;
+
+
+}
+
+.mark {
+    display: flex;
+    gap: 8%;
+    color: aliceblue;
+    font-family: "Work Sans", sans-serif;
+    font-size: 18px;
+}
+
+.fas {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.fas hr {
+    width: 70px;
+    border-top: 3px solid #2962ff
+}
+
+.fas p {
+    padding: 20px 0;
+    font-family: "Work Sans", sans-serif;
+    font-size: 18px;
+
+}
+
+.about {
+    width: 100%;
+    padding: 100px 0;
+    background-color: #2962ff10;
+}
+
+.aboutimg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.aboutimg img {
+    width: 60%;
+    border-radius: 7px;
+}
+
+.abouttxt p {
+    font-size: 20px;
+    padding-bottom: 30px;
+    font-family: "Work Sans", sans-serif;
+}
+
+.fas h1 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    padding-bottom: 10px;
+    font-size: 2.3em;
+}
+
+.feature {
+    background-color: white;
+    padding: 17px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.featureall {
+    display: flex;
+    gap: 30px;
+    color: #2962ff;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500;
+}
+
+.project {
+    padding: 100px 0;
+}
+
+.projectgrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+.myskills {
+    background-color: #2962ff10;
+    padding: 10% 0;
+}
+
+.skillgrid {
+    width: 80%;
+    margin: auto;
+    padding: 50px 70px;
+}
+
+.myapproach {
+    width: 60%;
+    background-color: beige;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+.myapproach h2 {
+    font-size: 4em;
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: #2962ff;
+}
+
+.myapproach p {
+    font-size: 1.5em;
+    font-family: "Work Sans", sans-serif;
+}
+
+.iconblock {
+    display: flex;
+    gap: 20px;
+}
+.iconblock a{
+    color: white;
+}
+
+.iconblock span {
+    width: 50px;
+    height: 50px;
+    background-color: #2962ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border-radius: 50%;
+    transition: 0.2s ease-in;
+    &:hover{
+        transform: translateY(-10px);
+    }
+
+}
+
+/* WhatsApp fixed button */
+.whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.whaticon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    background-color: #25D366;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    50% {
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    }
+    100% {
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+}
+
+.whaticon svg {
+    color: white;
+    font-size: 30px;
+    animation: shake 0.5s infinite;
+    animation-delay: 1s;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(-5deg);
+    }
+    75% {
+        transform: rotate(5deg);
+    }
+}
+
+.whaticon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+    animation-play-state: paused;
+}
+
+/* Responsive Design Improvements */
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .mycontainer {
+        width: 90%;
+        gap: 5%;
+    }
+    
+    .herotxt h1 {
+        font-size: 3em;
+    }
+    
+    .herotxt h3 {
+        font-size: 1.5em;
+    }
+    
+    .heroimg img {
+        width: 80%;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    .Hero {
+        padding: 20px 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+    }
+    
+    .mycontainer {
+        grid-template-columns: 1fr;
+        height: auto;
+        width: 90%;
+        padding: 20px 0;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .herotxt h1 {
+        font-size: 2.5em;
+        line-height: 1.2;
+    }
+    
+    .herotxt h3 {
+        font-size: 1.3em;
+        margin-top: 10px;
+    }
+    
+    .herotxt p {
+        font-size: 1em;
+        padding-top: 20px;
+        padding-bottom: 30px;
+        line-height: 1.6;
+    }
+    
+    .herobtn {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .btn1, .btn2 {
+        width: 200px;
+        padding: 15px 25px;
+        font-size: 0.9em;
+    }
+    
+    .heroimg {
+        order: -1;
+        margin-bottom: 30px;
+    }
+    
+    .heroimg img {
+        width: 60%;
+        max-width: 250px;
+        border-width: 15px;
+    }
+    
+    .ScrollMar {
+        padding: 15px 0;
+    }
+    
+    .mark {
+        font-size: 14px;
+        gap: 5%;
+    }
+    
+    .mark span {
+        padding: 0 10px;
+    }
+    
+    .about {
+        padding: 60px 20px;
+    }
+    
+    .fas {
+        width: 90%;
+    }
+    
+    .fas h1 {
+        font-size: 2em;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Skills Section Mobile Styles */
+    .myskills {
+        padding: 60px 20px;
+    }
+    
+    .skillgrid {
+        width: 90%;
+        padding: 30px 0;
+    }
+    
+    .myapproach {
+        width: 90%;
+        padding: 25px 20px;
+        margin-top: 30px;
+    }
+    
+    .myapproach h2 {
+        font-size: 2.5em;
+    }
+    
+    .myapproach p {
+        font-size: 1.2em;
+    }
+    
+    .featureall {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+    
+    .feature {
+        padding: 12px 15px;
+        font-size: 0.9em;
+    }
+    
+    .statall {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    
+    /* About Section Mobile Styles */
+    .about .mycontainer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+    }
+    
+    .aboutimg {
+        order: -1;
+        margin-bottom: 30px;
+    }
+    
+    .aboutimg img {
+        width: 80%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+    .abouttxt p {
+        font-size: 1em;
+        padding-bottom: 20px;
+        line-height: 1.6;
+    }
+    
+    .featureall {
+        flex-direction: column;
+        gap: 10px;
+        margin: 20px 0;
+    }
+    
+    .feature {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+    }
+    
+    /* Projects Section Mobile Styles */
+    .project {
+        padding: 60px 20px;
+    }
+    
+    .projectgrid {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 20px;
+        padding: 30px 0;
+    }
+    
+    .fas h1 {
+        font-size: 2em;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .herotxt h1 {
+        font-size: 2em;
+    }
+    
+    .herotxt h3 {
+        font-size: 1.1em;
+    }
+    
+    .herotxt p {
+        font-size: 0.9em;
+    }
+    
+    .btn1, .btn2 {
+        width: 180px;
+        padding: 12px 20px;
+    }
+    
+    .heroimg img {
+        width: 70%;
+        max-width: 200px;
+    }
+    
+    .mark {
+        font-size: 12px;
+    }
+    
+    .fas h1 {
+        font-size: 1.8em;
+    }
+    
+    /* Contact Section Mobile Styles */
+    section:last-child .mycontainer {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+        padding: 60px 20px;
+    }
+    
+    .iconblock {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .iconblock span {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .iconblock a {
+        font-size: 20px;
+    }
+    
+    .whatsapp {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .whaticon {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .whaticon svg {
+        font-size: 24px;
+    }
+}
