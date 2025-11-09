@@ -2,7 +2,7 @@
     {
         "id": 1,
         "title": "Studio, Coffe, Podcast Space Website",
-        "image": "/src/assets/JYDZ.png",
+        "image": "JYDZ.png",
         "description": "Building fast, modern websites with React and responsive design",
         "tags": ["Wordpress", "Canva", "UI/UX"],
         "link": "https://jydzinc.com/"
@@ -10,7 +10,7 @@
     {
         "id": 2,
         "title": "Non-Profitable Organization Website",
-        "image": "/src/assets/cjonyx.png",
+        "image": "cjonyx.png",
         "description": "Non-Profitable Organization Website",
         "tags": ["Wordpress", "Canva","UI/UX"],
         "link": "https://cjonyx.com.ng/"
@@ -18,7 +18,7 @@
     {
         "id": 3,
         "title": "Promotional Podcast Art",
-        "image": "/src/assets/reframe.png",
+        "image": "reframe.png",
         "description": "Promotional Posters, Podcast Art for a Podcast Studio",
         "tags": ["Canva", "UI/UX", "Design"],
         "link": "https://www.canva.com/design/DAGvsStnEQY/ggaB9vyXvGbChIc4bHsA3g/edit?utm_content=DAGvsStnEQY&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"

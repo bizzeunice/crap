@@ -45,6 +45,12 @@ function Home() {
     return () => window.removeEventListener('scroll', revealOnScroll);
   }, []);
 
+  // Resolve project image URLs for production builds
+  const resolvedProjects = projects.map((project) => ({
+    ...project,
+    image: new URL(`../assets/${project.image}`, import.meta.url).href,
+  }));
+
   return (
     <div className="main">
       <Header />
@@ -123,7 +129,7 @@ function Home() {
             <hr />
           </div>
           <div className="projectgrid">
-            {projects.map((project, index) => (
+            {resolvedProjects.map((project, index) => (
               <div key={index} className={`reveal animate-zoomIn animate-delay-${(index + 1) * 100}`}>
                 <ProjectCard {...project} />
               </div>
